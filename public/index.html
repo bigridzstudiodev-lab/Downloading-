@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090d1c">
+<title>SocialDownloader — Download made simple</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#"><span class="brand-mark">↓</span> social<span>downloader</span></a>
+  <nav><a href="#how">How it works</a><a href="#platforms">Platforms</a><button id="themeToggle" class="theme" aria-label="Toggle theme">☼</button></nav>
+</header>
+<main>
+  <section class="hero">
+    <div class="eyebrow"><span class="pulse"></span> YOUR ALL-IN-ONE MEDIA TOOL</div>
+    <h1>Your favourite content.<br><span>One simple download.</span></h1>
+    <p class="sub">Save public content you own or have permission to download. Paste a link to get started.</p>
+    <div class="download-card">
+      <div class="input-wrap"><span class="link-icon">↗</span><input id="urlInput" type="url" placeholder="Paste a video or image link here..." autocomplete="url"><button id="pasteBtn" class="paste">Paste</button></div>
+      <button id="downloadBtn" class="download-btn"><span>↓</span> Get download</button>
+      <div class="hint">By using this tool, you confirm you have the rights to download this content.</div>
+      <div id="status" class="status" role="status" aria-live="polite"></div>
+    </div>
+    <div class="platforms" id="platforms">
+      <span class="platform"><b class="tiktok">♪</b> TikTok</span>
+      <span class="platform"><b class="instagram">◎</b> Instagram</span>
+      <span class="platform"><b class="facebook">f</b> Facebook</span>
+      <span class="platform"><b class="youtube">▶</b> YouTube</span>
+      <span class="platform"><b class="xbrand">𝕏</b> X</span>
+      <span class="platform"><b class="pinterest">P</b> Pinterest</span>
+    </div>
+  </section>
+  <section class="how" id="how">
+    <div class="section-label">SIMPLE BY DESIGN</div><h2>Three steps. That's it.</h2>
+    <div class="steps">
+      <article><div class="step-icon">↗</div><h3>Copy the link</h3><p>Copy the link to the public video or image you want to save.</p></article>
+      <article><div class="step-icon">⌕</div><h3>Paste it here</h3><p>Paste the link into the box above. We’ll identify its platform.</p></article>
+      <article><div class="step-icon">↓</div><h3>Download your file</h3><p>When an authorized provider is connected, choose an available file and save it.</p></article>
+    </div>
+  </section>
+  <section class="notice"><span>ⓘ</span><div><b>Respect creators and platform rules</b><p>Only download content you created, have permission to use, or that the platform/provider makes available for download. This starter does not bypass private accounts, DRM, or other access restrictions.</p></div></section>
+</main>
+<footer><a class="brand" href="#"><span class="brand-mark">↓</span> social<span>downloader</span></a><span>Made for simple, responsible downloads.</span></footer>
+<script src="/app.js"></script>
+</body></html>
